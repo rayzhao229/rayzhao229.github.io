@@ -1674,3 +1674,24 @@ select:focus-visible {
 .product-scope li strong {
     color: var(--text);
 }
+
+/* ========== 产品中心 · 说明块内单列实拍图 ========== */
+.product-scope .scope-photo {
+    margin: 10px 0 12px;
+}
+
+.product-scope .scope-photo img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #f1f5f9;
+}
+
+.product-scope .scope-photo .photo-cap {
+    font-size: 12.5px;
+    color: #94a3b8;
+    margin: 6px 0 0;
+    line-height: 1.6;
+}
