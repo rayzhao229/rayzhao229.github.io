@@ -1779,3 +1779,42 @@ select:focus-visible {
     height: 320px;
     width: 100%;
 }
+
+/* ========== 产品中心：按钮区统一 + 末行通栏卡 ========== */
+.product-grid .product-detail .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 4px;
+}
+
+.product-grid .product-detail .card-actions .btn {
+    margin-top: 0;
+    align-self: auto;
+}
+
+.product-grid .product-card.wide-card {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.product-grid .product-card.wide-card .product-image {
+    height: auto;
+    width: 38%;
+    min-height: 230px;
+    flex: 0 0 38%;
+}
+
+.product-grid .product-card.wide-card .product-detail {
+    flex: 1;
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-grid .product-card.wide-card .product-detail .product-desc {
+    -webkit-line-clamp: 2;
+}
