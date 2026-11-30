@@ -1643,3 +1643,34 @@ select:focus-visible {
 @media (max-width: 768px) {
     .wechat-float { right: 16px; bottom: 76px; width: 44px; height: 44px; font-size: 12px; }
 }
+
+/* ========== 产品中心 · 我们做的铸件 说明块 ========== */
+.product-scope {
+    background: #f5f8fb;
+    border-left: 3px solid var(--primary);
+    border-radius: 4px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+}
+
+.product-scope h4 {
+    font-size: 15px;
+    color: var(--primary);
+    margin-bottom: 8px;
+}
+
+.product-scope ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.product-scope li {
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: var(--text-light);
+    margin-bottom: 4px;
+}
+
+.product-scope li strong {
+    color: var(--text);
+}
