@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Mining and crushing equipment">
+  <defs>
+    <linearGradient id="g" x="0" y="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c2d12"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <circle cx="700" cy="90" r="190" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="90" cy="520" r="150" fill="#ffffff" fill-opacity=".05"/>
+
+  <!-- 进料斗 -->
+  <path d="M250 150 L360 150 L330 210 L280 210 Z" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="9" stroke-linejoin="round"/>
+  <!-- 机体 -->
+  <path d="M250 210 L500 210 L500 430 L250 430 Z" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="9" stroke-linejoin="round"/>
+  <!-- 颚板（耐磨件） -->
+  <path d="M280 250 L330 250 L318 390 L280 390 Z" fill="#ffffff" fill-opacity=".16" stroke="#fff" stroke-opacity=".92" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M450 250 L430 250 L436 390 L472 390 Z" fill="#ffffff" fill-opacity=".10" stroke="#fff" stroke-opacity=".92" stroke-width="7" stroke-linejoin="round"/>
+  <!-- 飞轮 -->
+  <circle cx="510" cy="320" r="54" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="10"/>
+  <circle cx="510" cy="320" r="12" fill="#fff" fill-opacity=".92"/>
+  <!-- 输送带 -->
+  <path d="M500 430 L640 430 L700 500 L560 500" fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="9" stroke-linejoin="round"/>
+  <circle cx="585" cy="478" r="14" fill="none" stroke="#fff" stroke-opacity=".88" stroke-width="7"/>
+  <!-- 成品骨料 -->
+  <circle cx="300" cy="470" r="13" fill="#fff" fill-opacity=".8"/>
+  <circle cx="345" cy="482" r="10" fill="#fff" fill-opacity=".65"/>
+  <circle cx="385" cy="468" r="12" fill="#fff" fill-opacity=".7"/>
+  <text x="400" y="556" text-anchor="middle" fill="#fff" fill-opacity=".92" font-family="Helvetica,Arial,sans-serif" font-size="34">Crushers, feeders, screens &amp; wear parts</text>
+  <text x="400" y="590" text-anchor="middle" fill="#fff" fill-opacity=".6" font-family="Helvetica,Arial,sans-serif" font-size="18">Mining &amp; Crushing Equipment</text>
+</svg>
