@@ -57,7 +57,7 @@ function openNewsDetail(id) {
         1: {
             title: 'Core Product Focus: Five Industrial Lines Now in Supply',
             date: '2026-11-16',
-            content: '<p>Protective products material rolls, circuit breakers, cast stainless steel parts, HDPE plastic products and mining and crushing equipment are now all available for supply. You can order a single category, or consolidate several categories into one container to spread freight cost.</p><p>Specifications, material certificates and packing lists are available on request for every category.</p>'
+            content: '<p>Protective products material rolls, circuit breakers, cast stainless steel parts, HDPE plastic products and mining and crushing equipment are now all available for supply. You can order a single category, or consolidate several categories into one container to spread freight cost.</p><p>Specifications and packing lists are available on request for every category.</p>'
         },
         2: {
             title: 'How Your Order Progresses: Four Milestones to Delivery',
@@ -68,7 +68,7 @@ function openNewsDetail(id) {
         1: {
             title: '主营品类说明：五大工业品线同步供应',
             date: '2026-11-16',
-            content: '<p>公司是综合贸易公司，工业品全品类均可承接采购委托；防护制品原材料卷材、断路器、铸造不锈钢件、HDPE 塑料制品与矿山设备及破碎机械是当前重点产品线，已同步开放供应。既可以单品类采购，也可以多品类拼柜发运，摊薄运费与仓储成本。</p><p>各品类均可提供规格表、材质证明与装箱单据，定制类产品可在确认图纸后安排排产。</p>'
+            content: '<p>公司是综合贸易公司，工业品全品类均可承接采购委托；防护制品原材料卷材、断路器、铸造不锈钢件、HDPE 塑料制品与矿山设备及破碎机械是当前重点产品线，已同步开放供应。既可以单品类采购，也可以多品类拼柜发运，摊薄运费与仓储成本。</p><p>各品类均可提供规格表与装箱单据，定制类产品可在确认图纸后安排排产。</p>'
         },
         2: {
             title: '交付流程说明：从下单到到货的四个节点',
