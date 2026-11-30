@@ -1818,3 +1818,48 @@ select:focus-visible {
 .product-grid .product-card.wide-card .product-detail .product-desc {
     -webkit-line-clamp: 2;
 }
+
+/* ========== 下载中心 ========== */
+.download-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    margin-top: 28px;
+}
+
+.download-item {
+    background: #fff;
+    border: 1px solid var(--border, #e5e9f0);
+    border-radius: var(--radius);
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    box-shadow: var(--shadow);
+}
+
+.download-item h3 {
+    font-size: 19px;
+    color: var(--primary);
+    margin-bottom: 6px;
+}
+
+.download-item p {
+    font-size: 14px;
+    color: var(--text-light, #667);
+    line-height: 1.7;
+}
+
+.download-item .btn {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+.download-note {
+    margin-top: 32px;
+    padding: 18px 22px;
+    background: var(--bg-light, #f5f7fa);
+    border-radius: var(--radius);
+    font-size: 15px;
+    line-height: 1.8;
+}
